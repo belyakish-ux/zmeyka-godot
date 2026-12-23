@@ -21,11 +21,11 @@ zoom = Vector2(5, 5)
 layer = 2
 
 [node name="VolumeButton" type="TextureButton" parent="CanvasLayer" unique_id=1933930648]
-offset_left = 670.0
-offset_top = 368.0
-offset_right = 701.0
-offset_bottom = 399.0
-scale = Vector2(0.5600011, 0.5600011)
+offset_left = 1079.0
+offset_top = 574.0
+offset_right = 1110.0
+offset_bottom = 605.0
+scale = Vector2(2.0800023, 2.0800023)
 texture_normal = ExtResource("3_jyhfs")
-texture_focused = ExtResource("4_tbgi4")
+texture_hover = ExtResource("4_tbgi4")
 stretch_mode = 0
