@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://cafo11jblajgm"]
+
+[ext_resource type="Script" uid="uid://bfkvktmkwhw4s" path="res://scripts/main.gd" id="1_o5qli"]
+[ext_resource type="Texture2D" uid="uid://ila85h1ajcih" path="res://assets/buttons/volume_button_default.png" id="3_jyhfs"]
+[ext_resource type="Texture2D" uid="uid://bucgj08o4c6j2" path="res://assets/buttons/volume_button_focused.png" id="4_tbgi4"]
+
+[node name="Main" type="Node2D" unique_id=911102151]
+script = ExtResource("1_o5qli")
+
+[node name="SnakeContainer" type="Node2D" parent="." unique_id=734378285]
+
+[node name="MoveTimer" type="Timer" parent="." unique_id=833962811]
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=540732642]
+position = Vector2(576, 324)
+zoom = Vector2(5, 5)
+
+[node name="FieldContainer" type="Node2D" parent="." unique_id=326566181]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1671609439]
+layer = 2
+
+[node name="VolumeButton" type="TextureButton" parent="CanvasLayer" unique_id=1933930648]
+offset_left = 670.0
+offset_top = 368.0
+offset_right = 701.0
+offset_bottom = 399.0
+scale = Vector2(0.5600011, 0.5600011)
+texture_normal = ExtResource("3_jyhfs")
+texture_focused = ExtResource("4_tbgi4")
+stretch_mode = 0
